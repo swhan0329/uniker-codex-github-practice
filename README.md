@@ -2,6 +2,13 @@
 
 This is a safe practice repository for learning the GitHub workflow with Codex.
 
+## Test Text
+
+- 한서
+- 테스트 글자 삽입
+- Codex로 README.md 수정 테스트
+- GitHub 브랜치 작업 확인용 문장
+
 ## Goal
 
 - Make a small local change.
@@ -20,4 +27,3 @@ Return the result as:
 - changed files
 - latest commit
 - next safe Git action
-
