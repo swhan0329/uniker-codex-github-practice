@@ -21,3 +21,11 @@ Return the result as:
 - latest commit
 - next safe Git action
 
+## Text add test
+
+- Name: 김성호
+- Test text insertion: this line was added for branch practice.
+- Korean test sentence: 테스트 글자를 README 파일에 삽입했습니다.
+- Mixed content check: Codex, Git, branch, commit, push.
+- Simple memo: 다양한 테스트용 문구를 추가해서 변경 사항을 확인합니다.
+
