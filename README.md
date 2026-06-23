@@ -2,9 +2,16 @@
 
 GitHub workflow를 안전하게 연습하기 위한 Codex 실습 저장소입니다.
 
-## Contributor
+## Contributors
 
 - 김문기
+
+## Test Text
+
+- 한서
+- 테스트 글자 삽입
+- Codex로 README.md 수정 테스트
+- GitHub 브랜치 작업 확인용 문장
 
 ## Practice Goal
 
