@@ -2,6 +2,11 @@
 
 This is a safe practice repository for learning the GitHub workflow with Codex.
 
+## Practice note
+
+- Name: 인애
+- Test text: 인애가 GitHub 브랜치 연습을 위해 추가한 테스트 문장입니다.
+
 ## Goal
 
 - Make a small local change.
