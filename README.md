@@ -2,12 +2,10 @@
 
 This is a safe practice repository for learning the GitHub workflow with Codex.
 
-## Test Text
+## Practice note
 
-- 한서
-- 테스트 글자 삽입
-- Codex로 README.md 수정 테스트
-- GitHub 브랜치 작업 확인용 문장
+- Name: 인애
+- Test text: 인애가 GitHub 브랜치 연습을 위해 추가한 테스트 문장입니다.
 
 ## Goal
 
