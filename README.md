@@ -25,4 +25,3 @@ Return the result as:
 - changed files
 - latest commit
 - next safe Git action
-
